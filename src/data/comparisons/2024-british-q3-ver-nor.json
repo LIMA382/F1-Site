@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "racescope.comparison.v1",
+  "context": {
+    "season": 2024,
+    "event": "British Grand Prix",
+    "country": "United Kingdom",
+    "session": "Qualifying",
+    "segment": "Q3",
+    "circuit": "Silverstone"
+  },
+  "driverA": {
+    "code": "VER",
+    "name": "Max Verstappen",
+    "team": "Red Bull Racing",
+    "color": "#3671C6",
+    "lapTime": "1:26.720",
+    "lapTimeSeconds": 86.72,
+    "compound": "SOFT"
+  },
+  "driverB": {
+    "code": "NOR",
+    "name": "Lando Norris",
+    "team": "McLaren",
+    "color": "#FF8000",
+    "lapTime": "1:26.600",
+    "lapTimeSeconds": 86.6,
+    "compound": "SOFT"
+  },
+  "result": {
+    "gapSeconds": -0.12,
+    "gapLabel": "-0.120s",
+    "advantageDriver": "NOR",
+    "headline": "NOR is 0.120s faster than VER."
+  },
+  "track": {
+    "viewBox": "0 0 800 500",
+    "points": [
+      { "x": 690, "y": 230 },
+      { "x": 590, "y": 150 },
+      { "x": 410, "y": 170 },
+      { "x": 220, "y": 95 },
+      { "x": 145, "y": 245 },
+      { "x": 270, "y": 360 },
+      { "x": 510, "y": 330 },
+      { "x": 650, "y": 240 }
+    ],
+    "advantageZones": [
+      { "id": "zone-1", "startDistance": 0, "endDistance": 491, "advantage": "VER", "deltaChange": 0.041 },
+      { "id": "zone-2", "startDistance": 491, "endDistance": 982, "advantage": "NOR", "deltaChange": -0.069 },
+      { "id": "zone-3", "startDistance": 982, "endDistance": 1473, "advantage": "NOR", "deltaChange": -0.092 }
+    ]
+  },
+  "telemetry": {
+    "distance": [0, 842, 1684, 2526, 3368, 4210, 5052, 5891],
+    "delta": [0, 0.07, -0.02, -0.09, -0.13, -0.12, -0.12, -0.12],
+    "driverA": {
+      "time": [0, 11.6, 23.5, 36.1, 49.6, 63.3, 75.1, 86.72],
+      "speed": [282, 291, 244, 229, 311, 212, 172, 302],
+      "throttle": [100, 88, 74, 66, 100, 56, 48, 100],
+      "brake": [0, 12, 18, 22, 0, 36, 40, 0],
+      "gear": [7, 7, 6, 5, 8, 5, 4, 7],
+      "drs": [0, 0, 0, 0, 1, 0, 0, 1]
+    },
+    "driverB": {
+      "time": [0, 11.67, 23.48, 36.01, 49.47, 63.18, 74.98, 86.6],
+      "speed": [283, 289, 249, 235, 314, 216, 174, 305],
+      "throttle": [100, 86, 78, 70, 100, 60, 50, 100],
+      "brake": [0, 14, 16, 19, 0, 34, 38, 0],
+      "gear": [7, 7, 6, 5, 8, 5, 4, 7],
+      "drs": [0, 0, 0, 0, 1, 0, 0, 1]
+    }
+  },
+  "insights": [
+    {
+      "id": "sector2",
+      "location": "Sector 2",
+      "driver": "NOR",
+      "delta": "0.151s",
+      "summary": "NOR is stronger here based on the sector split."
+    }
+  ],
+  "metrics": {
+    "topSpeed": { "VER": 311, "NOR": 314 },
+    "minSpeed": { "VER": 172, "NOR": 174 }
+  }
+}

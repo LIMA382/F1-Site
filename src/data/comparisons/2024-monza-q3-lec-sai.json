@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "racescope.comparison.v1",
+  "context": {
+    "season": 2024,
+    "event": "Italian Grand Prix",
+    "country": "Italy",
+    "session": "Qualifying",
+    "segment": "Q3",
+    "circuit": "Monza"
+  },
+  "driverA": {
+    "code": "LEC",
+    "name": "Charles Leclerc",
+    "team": "Ferrari",
+    "color": "#E80020",
+    "lapTime": "1:19.307",
+    "lapTimeSeconds": 79.307,
+    "compound": "SOFT"
+  },
+  "driverB": {
+    "code": "SAI",
+    "name": "Carlos Sainz",
+    "team": "Ferrari",
+    "color": "#C00012",
+    "lapTime": "1:19.441",
+    "lapTimeSeconds": 79.441,
+    "compound": "SOFT"
+  },
+  "result": {
+    "gapSeconds": 0.134,
+    "gapLabel": "+0.134s",
+    "advantageDriver": "LEC",
+    "headline": "LEC is 0.134s faster than SAI."
+  },
+  "track": {
+    "viewBox": "0 0 800 500",
+    "points": [
+      { "x": 105, "y": 385 },
+      { "x": 170, "y": 155 },
+      { "x": 335, "y": 95 },
+      { "x": 548, "y": 135 },
+      { "x": 688, "y": 275 },
+      { "x": 604, "y": 386 },
+      { "x": 385, "y": 407 },
+      { "x": 172, "y": 390 }
+    ],
+    "advantageZones": [
+      { "id": "zone-1", "startDistance": 0, "endDistance": 720, "advantage": "LEC", "deltaChange": 0.058 },
+      { "id": "zone-2", "startDistance": 720, "endDistance": 1650, "advantage": "SAI", "deltaChange": -0.026 },
+      { "id": "zone-3", "startDistance": 1650, "endDistance": 2960, "advantage": "LEC", "deltaChange": 0.102 }
+    ]
+  },
+  "telemetry": {
+    "distance": [0, 820, 1640, 2460, 3280, 4100, 4920, 5793],
+    "delta": [0, 0.04, 0.03, 0.08, 0.11, 0.09, 0.13, 0.134],
+    "driverA": {
+      "time": [0, 10.7, 21.4, 32.6, 44.1, 55.9, 67.7, 79.307],
+      "speed": [331, 319, 176, 333, 221, 304, 186, 329],
+      "throttle": [100, 92, 45, 100, 61, 100, 50, 100],
+      "brake": [0, 18, 56, 0, 34, 0, 48, 0],
+      "gear": [8, 8, 4, 8, 5, 7, 4, 8],
+      "drs": [1, 1, 0, 1, 0, 1, 0, 1]
+    },
+    "driverB": {
+      "time": [0, 10.74, 21.43, 32.68, 44.21, 55.99, 67.83, 79.441],
+      "speed": [329, 321, 178, 331, 219, 306, 184, 327],
+      "throttle": [100, 94, 48, 100, 58, 100, 47, 100],
+      "brake": [0, 16, 54, 0, 37, 0, 51, 0],
+      "gear": [8, 8, 4, 8, 5, 7, 4, 8],
+      "drs": [1, 1, 0, 1, 0, 1, 0, 1]
+    }
+  },
+  "insights": [
+    {
+      "id": "rettifilo",
+      "location": "Rettifilo braking",
+      "driver": "LEC",
+      "delta": "0.058s",
+      "summary": "LEC builds the first margin under braking and keeps the car straighter on exit."
+    },
+    {
+      "id": "lesmo",
+      "location": "Lesmo 2 exit",
+      "driver": "SAI",
+      "delta": "0.026s",
+      "summary": "SAI briefly claws back time with cleaner throttle pickup through the second Lesmo."
+    },
+    {
+      "id": "ascari",
+      "location": "Ascari to Parabolica",
+      "driver": "LEC",
+      "delta": "0.102s",
+      "summary": "LEC carries more speed through the transition and protects the advantage to the line."
+    }
+  ],
+  "metrics": {
+    "topSpeed": { "LEC": 333, "SAI": 331 },
+    "minSpeed": { "LEC": 176, "SAI": 178 }
+  }
+}

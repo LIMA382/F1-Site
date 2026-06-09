@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "racescope.comparison.v1",
+  "context": {
+    "season": 2024,
+    "event": "Belgian Grand Prix",
+    "country": "Belgium",
+    "session": "Race",
+    "segment": "Lap 31",
+    "circuit": "Spa-Francorchamps"
+  },
+  "driverA": {
+    "code": "PIA",
+    "name": "Oscar Piastri",
+    "team": "McLaren",
+    "color": "#FF8000",
+    "lapTime": "1:48.902",
+    "lapTimeSeconds": 108.902,
+    "compound": "HARD"
+  },
+  "driverB": {
+    "code": "RUS",
+    "name": "George Russell",
+    "team": "Mercedes",
+    "color": "#27F4D2",
+    "lapTime": "1:49.116",
+    "lapTimeSeconds": 109.116,
+    "compound": "HARD"
+  },
+  "result": {
+    "gapSeconds": 0.214,
+    "gapLabel": "+0.214s",
+    "advantageDriver": "PIA",
+    "headline": "PIA is 0.214s faster than RUS."
+  },
+  "track": {
+    "viewBox": "0 0 800 500",
+    "points": [
+      { "x": 132, "y": 360 },
+      { "x": 210, "y": 245 },
+      { "x": 305, "y": 122 },
+      { "x": 470, "y": 84 },
+      { "x": 662, "y": 155 },
+      { "x": 618, "y": 300 },
+      { "x": 420, "y": 390 },
+      { "x": 210, "y": 405 }
+    ],
+    "advantageZones": [
+      { "id": "zone-1", "startDistance": 0, "endDistance": 970, "advantage": "RUS", "deltaChange": -0.048 },
+      { "id": "zone-2", "startDistance": 970, "endDistance": 2210, "advantage": "PIA", "deltaChange": 0.168 },
+      { "id": "zone-3", "startDistance": 2210, "endDistance": 4550, "advantage": "PIA", "deltaChange": 0.094 }
+    ]
+  },
+  "telemetry": {
+    "distance": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7004],
+    "delta": [0, -0.05, 0.04, 0.13, 0.18, 0.2, 0.21, 0.214],
+    "driverA": {
+      "time": [0, 15.1, 30.6, 46.3, 62.2, 78.1, 93.9, 108.902],
+      "speed": [292, 309, 277, 228, 318, 241, 184, 301],
+      "throttle": [100, 100, 82, 68, 100, 72, 52, 100],
+      "brake": [0, 0, 14, 30, 0, 22, 41, 0],
+      "gear": [7, 8, 7, 6, 8, 6, 4, 7],
+      "drs": [1, 1, 0, 0, 1, 0, 0, 1]
+    },
+    "driverB": {
+      "time": [0, 15.05, 30.64, 46.43, 62.38, 78.3, 94.11, 109.116],
+      "speed": [295, 312, 273, 225, 316, 238, 181, 299],
+      "throttle": [100, 100, 80, 64, 100, 69, 48, 100],
+      "brake": [0, 0, 17, 34, 0, 25, 45, 0],
+      "gear": [7, 8, 7, 6, 8, 6, 4, 7],
+      "drs": [1, 1, 0, 0, 1, 0, 0, 1]
+    }
+  },
+  "insights": [
+    {
+      "id": "kemmel",
+      "location": "Kemmel straight",
+      "driver": "RUS",
+      "delta": "0.048s",
+      "summary": "RUS starts the lap stronger with a small straight-line advantage."
+    },
+    {
+      "id": "sector2",
+      "location": "Sector 2",
+      "driver": "PIA",
+      "delta": "0.168s",
+      "summary": "PIA carries more speed through the middle sector and needs less brake in the load changes."
+    },
+    {
+      "id": "busstop",
+      "location": "Bus Stop entry",
+      "driver": "PIA",
+      "delta": "0.094s",
+      "summary": "PIA protects the lap with a cleaner final braking phase and earlier throttle release."
+    }
+  ],
+  "metrics": {
+    "topSpeed": { "PIA": 318, "RUS": 316 },
+    "minSpeed": { "PIA": 184, "RUS": 181 }
+  }
+}
